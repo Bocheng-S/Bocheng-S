@@ -16,7 +16,6 @@ BA Candidate in Diplomacy
 
 ### | Core Interests
 
-- **大國武器移轉的政治邏輯及其對區域安全秩序的影響**：主要關注美國對亞洲盟邦的軍售與安全承諾，並探討國際結構、威脅認知與國內決策過程如何共同形塑美國的對外安全政策。
 - *I am broadly interested in the political logic of great-power arms transfers and their implications for regional security order, with a particular focus on how structural pressures, threat perceptions, and domestic decision-making processes shape U.S. security policy toward its Asian allies.*
 
 ### | Research Topics of Interest
@@ -32,7 +31,6 @@ BA Candidate in Diplomacy
 
 - East Asia
 - China
-- Russia
 
 ---
 
