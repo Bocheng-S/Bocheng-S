@@ -16,21 +16,13 @@ BA Candidate in Diplomacy
 
 ### | Core Interests
 
-- *I am broadly interested in the political logic of great-power arms transfers and their implications for regional security order, with a particular focus on how structural pressures, threat perceptions, and domestic decision-making processes shape U.S. security policy toward its Asian allies.*
 
 ### | Research Topics of Interest
 
-- Great Power's Threat Perception
-- Alliance Politics
-- Reputation & Credibility in International Politics
-- Arms Transfers & Security Assistance
-- China Foreign Policy
-- East Asia Regional Security
 
 ### | Regional Focus
 
-- East Asia
-- China
+
 
 ---
 
@@ -38,18 +30,3 @@ BA Candidate in Diplomacy
 
 ### | Taiwan NSTC Undergraduate Research Grant (Proposed/In Progress)
 
-*The Political Logic of U.S. Arms Transfers to Asian Allies: Threat Perception, Organizational Processes, and Regional Security*
-
-- Examines the relationship between U.S. arms transfers to Asian allies and changes in Chinese threat perception.
-- Explores how structural pressures are interpreted and translated into foreign policy through threat perception, organizational processes, and bureaucratic politics.
-- *A quantitative exploration of the relationship between U.S. arms transfers to Asian allies and Chinese threat perception.*
-
----
-
-## | Contact
-
-- **Email:** 114203046@g.nccu.edu.tw
-
----
-
-> *Last updated: August 2026*
